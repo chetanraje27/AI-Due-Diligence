@@ -1,0 +1,14 @@
+.venv/
+venv/
+node_modules/
+frontend/
+.git/
+__pycache__/
+*.pyc
+.env
+.env.local
+uploads/
+aidd.db
+*.db
+.vscode/
+.idea/
